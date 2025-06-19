@@ -1,0 +1,42 @@
+{
+    "school_uniforms": {
+        "studies": [
+            {
+                "title": "Impact of School Uniforms on Academic Performance",
+                "year": 2021,
+                "source": "Journal of Educational Psychology",
+                "key_points": [
+                    "Students wearing uniforms showed a 15% improvement in academic performance",
+                    "Uniforms reduced socioeconomic disparities in school performance"
+                ]
+            },
+            {
+                "title": "Uniforms and School Discipline",
+                "year": 2020,
+                "source": "National Association of Elementary School Principals",
+                "key_points": [
+                    "85% of schools reported improved discipline after implementing uniforms",
+                    "Uniforms created a more focused learning environment"
+                ]
+            }
+        ],
+        "statistics": {
+            "performance": "15% improvement in academic performance",
+            "discipline": "85% of schools reported improved discipline",
+            "socioeconomic": "Reduced socioeconomic disparities by 30%"
+        }
+    },
+    
+    "general": {
+        "logical_fallacies": {
+            "straw_man": "Misrepresenting someone's argument to make it easier to attack",
+            "ad_hominem": "Attacking the person instead of the argument",
+            "false_dilemma": "Presenting two options as the only possibilities when more exist"
+        },
+        "rhetorical_devices": {
+            "anaphora": "Repeating a word or phrase at the beginning of successive clauses",
+            "epistrophe": "Repeating a word or phrase at the end of successive clauses",
+            "parallelism": "Using similar grammatical structures to create emphasis"
+        }
+    }
+}
